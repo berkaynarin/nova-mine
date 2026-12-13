@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- nova-mine project ---
+# Raw Open Food Facts exports are huge and re-downloadable: never commit them.
+# Only the .gitkeep placeholder keeps the folder in the repo.
+data/raw/*
+!data/raw/.gitkeep
+
+# Safety net against large data files landing in other folders by accident.
+*.csv.gz
+*.parquet.gz
+*.jsonl.gz
